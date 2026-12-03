@@ -1,0 +1,6 @@
+
+pytest
+playwright
+pytest-playwright
+python-dotenv
+certifi
